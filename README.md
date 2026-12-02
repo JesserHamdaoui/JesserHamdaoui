@@ -10,11 +10,11 @@
 
 ### Stats
 
-I've been on GitHub for **4** years, pushed **1773** commits, opened **38** issues, and submitted **71** pull requests across **80** repositories, with contributions to **11** public repositories.
+I've been on GitHub for **4** years, pushed **1817** commits, opened **38** issues, and submitted **74** pull requests across **80** repositories, with contributions to **11** public repositories.
 
 Longest commit streak: **9** days.
 
-Top languages: **TypeScript** (36.5%) **Python** (35.3%) **HTML** (12.3%) **CSS** (6%) **JavaScript** (4.2%) **Vue** (2.1%) **PLpgSQL** (1.6%) **Other** (1.6%) 
+Top languages: **TypeScript** (37.7%) **Python** (34.6%) **HTML** (12.1%) **CSS** (5.9%) **JavaScript** (4.1%) **Vue** (2.1%) **PLpgSQL** (1.6%) **Other** (1.6%) 
 </td></tr></table>
 
 <table><tr><td valign="top" width="33%">
